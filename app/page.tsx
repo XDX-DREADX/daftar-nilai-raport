@@ -26,12 +26,30 @@ const SUBJECTS: { key: keyof Omit<StudentGrade, 'id' | 'nama' | 'jenisKelamin'>;
 
 // --- Initial Data ---
 const initialStudents: StudentGrade[] = [
-  { id: 1, nama: 'Ahmad Fauzi', jenisKelamin: 'L', matematika: 85, bIndonesia: 78, bInggris: 90, ipa: 88, ips: 75 },
-  { id: 2, nama: 'Siti Nurhaliza', jenisKelamin: 'P', matematika: 92, bIndonesia: 88, bInggris: 85, ipa: 90, ips: 87 },
-  { id: 3, nama: 'Budi Santoso', jenisKelamin: 'L', matematika: 70, bIndonesia: 75, bInggris: 68, ipa: 72, ips: 80 },
-  { id: 4, nama: 'Dewi Lestari', jenisKelamin: 'P', matematika: 95, bIndonesia: 92, bInggris: 88, ipa: 93, ips: 90 },
-  { id: 5, nama: 'Rizky Pratama', jenisKelamin: 'L', matematika: 78, bIndonesia: 82, bInggris: 75, ipa: 80, ips: 85 },
-  { id: 6, nama: 'Anisa Rahma', jenisKelamin: 'P', matematika: 88, bIndonesia: 90, bInggris: 92, ipa: 85, ips: 88 },
+  { id: 1, nama: 'Muhamad Azis Bintang Samudra XI.3', jenisKelamin: 'L', matematika: 88, bIndonesia: 85, bInggris: 90, ipa: 86, ips: 82 },
+  { id: 2, nama: 'Rofifah Nurkhairy XI.3', jenisKelamin: 'P', matematika: 92, bIndonesia: 95, bInggris: 88, ipa: 90, ips: 89 },
+  { id: 3, nama: 'Ainiya azmi shafa XI.3', jenisKelamin: 'P', matematika: 85, bIndonesia: 88, bInggris: 92, ipa: 84, ips: 85 },
+  { id: 4, nama: 'alghani Haikal Rahman XI.3', jenisKelamin: 'L', matematika: 78, bIndonesia: 80, bInggris: 75, ipa: 82, ips: 79 },
+  { id: 5, nama: 'Ara Miskya Tabita XI.3', jenisKelamin: 'P', matematika: 95, bIndonesia: 90, bInggris: 94, ipa: 91, ips: 88 },
+  { id: 6, nama: 'Arfi Dimas Wikrama XI.3', jenisKelamin: 'L', matematika: 82, bIndonesia: 85, bInggris: 80, ipa: 86, ips: 84 },
+  { id: 7, nama: 'Atharana Hazmi Rafif XI.3', jenisKelamin: 'L', matematika: 89, bIndonesia: 82, bInggris: 85, ipa: 90, ips: 86 },
+  { id: 8, nama: 'Aurelia Azzahra Inayah Santoso XI.3', jenisKelamin: 'P', matematika: 91, bIndonesia: 94, bInggris: 95, ipa: 89, ips: 92 },
+  { id: 9, nama: 'Avril Indah Kirana XI.3', jenisKelamin: 'P', matematika: 87, bIndonesia: 89, bInggris: 90, ipa: 85, ips: 88 },
+  { id: 10, nama: 'Dzaki Zayyan Fadhailir Robby XI.3', jenisKelamin: 'L', matematika: 90, bIndonesia: 85, bInggris: 88, ipa: 92, ips: 87 },
+  { id: 11, nama: 'Eksak Munajat Pratama XI.3', jenisKelamin: 'L', matematika: 84, bIndonesia: 80, bInggris: 82, ipa: 88, ips: 85 },
+  { id: 12, nama: 'Faiz Satya Dhanurendra XI.3', jenisKelamin: 'L', matematika: 93, bIndonesia: 88, bInggris: 90, ipa: 94, ips: 89 },
+  { id: 13, nama: 'Ganesha Teguh Syahriza XI.3', jenisKelamin: 'L', matematika: 86, bIndonesia: 84, bInggris: 88, ipa: 85, ips: 87 },
+  { id: 14, nama: 'Ghazy Alkamil Ahmad XI.3', jenisKelamin: 'L', matematika: 88, bIndonesia: 86, bInggris: 91, ipa: 89, ips: 85 },
+  { id: 15, nama: 'Ikhsan Dzaky Rakan XI.3', jenisKelamin: 'L', matematika: 85, bIndonesia: 82, bInggris: 80, ipa: 87, ips: 84 },
+  { id: 16, nama: 'Irsyad Al Ghifari Fauzi XI.1', jenisKelamin: 'L', matematika: 92, bIndonesia: 89, bInggris: 93, ipa: 91, ips: 88 },
+  { id: 17, nama: 'Kayana Amira Kinanti XI.3', jenisKelamin: 'P', matematika: 90, bIndonesia: 95, bInggris: 92, ipa: 88, ips: 91 },
+  { id: 18, nama: 'Keyla Adisti Santoso XI.3', jenisKelamin: 'P', matematika: 89, bIndonesia: 91, bInggris: 88, ipa: 85, ips: 90 },
+  { id: 19, nama: 'Khonsa Nurina Utami XI.3', jenisKelamin: 'P', matematika: 94, bIndonesia: 96, bInggris: 95, ipa: 92, ips: 94 },
+  { id: 20, nama: 'Marisa Salma XI.3', jenisKelamin: 'P', matematika: 86, bIndonesia: 88, bInggris: 90, ipa: 84, ips: 89 },
+  { id: 21, nama: 'Moch. Farhat Alfaridzi XI.6', jenisKelamin: 'L', matematika: 81, bIndonesia: 80, bInggris: 78, ipa: 83, ips: 82 },
+  { id: 22, nama: 'Muhamad Raihan Akash Ardhani XI.3', jenisKelamin: 'L', matematika: 87, bIndonesia: 85, bInggris: 89, ipa: 88, ips: 86 },
+  { id: 23, nama: 'Muhammad Alif Arridho XI.4', jenisKelamin: 'L', matematika: 90, bIndonesia: 88, bInggris: 85, ipa: 92, ips: 89 },
+  { id: 24, nama: 'Muhammad Aulia Rahman XI.3', jenisKelamin: 'L', matematika: 92, bIndonesia: 86, bInggris: 88, ipa: 90, ips: 87 }
 ];
 
 // --- Helper ---
